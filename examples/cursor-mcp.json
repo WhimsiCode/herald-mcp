@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "herald": {
+      "command": "npx",
+      "args": ["-y", "@whimsicode/herald-mcp"],
+      "env": {
+        "DISCORD_TOKEN": "YOUR_BOT_TOKEN",
+        "DISCORD_MCP_TOOLSETS": "discovery,messages,webhooks",
+        "DISCORD_ALLOWED_GUILDS": "YOUR_GUILD_ID"
+      }
+    }
+  }
+}

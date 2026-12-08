@@ -1,0 +1,19 @@
+{
+  "channel_id": "YOUR_PRS_CHANNEL_ID",
+  "content": "",
+  "title": "PR opened: short title",
+  "url": "https://github.com/org/repo/pull/123",
+  "description": "One-line summary of what the PR does.",
+  "color": "#D97706",
+  "author": {
+    "name": "Herald",
+    "icon_url": "https://raw.githubusercontent.com/WhimsiCode/herald-mcp/main/assets/herald-icon.jpg"
+  },
+  "fields": [
+    { "name": "Author", "value": "@someone", "inline": true },
+    { "name": "Branch", "value": "`feature/…` → `main`", "inline": true },
+    { "name": "Repo", "value": "`org/repo`", "inline": true }
+  ],
+  "footer": "Herald · Quack",
+  "timestamp": true
+}

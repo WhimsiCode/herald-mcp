@@ -1,0 +1,47 @@
+{
+  "name": "@whimsicode/herald-mcp",
+  "version": "1.0.0",
+  "description": "Herald — Quack/Ugly Duckling Discord MCP for announcing PRs. Thin branded wrapper over @pasympa/discord-mcp with discovery + messages + webhooks defaults.",
+  "type": "commonjs",
+  "bin": {
+    "herald-mcp": "bin/herald-mcp.js"
+  },
+  "files": [
+    "bin",
+    "assets",
+    "examples",
+    "README.md",
+    "SHARE.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/herald-mcp.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "@pasympa/discord-mcp": "^2.7.1"
+  },
+  "keywords": [
+    "herald",
+    "discord",
+    "mcp",
+    "pull-request",
+    "pr-announce",
+    "quack",
+    "ugly-duckling",
+    "cursor",
+    "claude"
+  ],
+  "author": "WhimsiCode Software Solutions",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/WhimsiCode/herald-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/WhimsiCode/herald-mcp/issues"
+  },
+  "homepage": "https://github.com/WhimsiCode/herald-mcp#readme"
+}
